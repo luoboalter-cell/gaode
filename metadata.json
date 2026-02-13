@@ -1,0 +1,5 @@
+{
+  "name": "高德智投诊断 (Amap AdPulse)",
+  "description": "基于 AI 的高德地图广告投放诊断系统，专注 LBS 营销与到店转化分析。",
+  "requestFramePermissions": []
+}
